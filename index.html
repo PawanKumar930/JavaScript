@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .main{
+        height: 100vh;
+        width: 100vw;
+        display:  flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+    #container{
+        height: 250px;
+        width: 400px;
+        border: 2px solid black;
+        border-radius: 10px;
+        position: relative;
+        
+    }
+    #pre{
+        position: absolute;
+        top: 50%;
+        left: 5px;
+    }
+    #next{
+        position: absolute;
+        top: 50%;
+        right: 5px;
+    }
+    #img{
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 9px;
+    }
+    #link{
+        width: 350px;
+    }
+    #dots{
+        text-align: center;
+    }
+    .dot{
+        height: 12px;
+        width: 12px;
+        margin: 5px;
+        display:  inline-block;
+        background-color: gray;
+        border-radius: 50%;
+        cursor: pointer;
+    }
+    .active{
+        background-color: black;
+    }
+</style>
+<body>
+    <div class="main">
+        <div>
+            <input type="text" id="link" placeholder="Paste Here image link for add new image....">
+            <button onclick="add()">add</button>
+        </div>
+        <div id="container">
+            
+            <img src="" alt="" id="img" >
+            
+            <button id="pre" onclick="pre()"><</button>
+            <button id="next" onclick="next()">></button>
+        </div>
+        <div id="dots"></div>
+    </div>
+        <script src="script.js"></script>
+</body>
+</html>
